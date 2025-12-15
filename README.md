@@ -8,7 +8,6 @@ Answer: Based on the provided context, the Attention function is shown with two 
 
 Sources:
   1. attention_paper.pdf
-  2. attention_paper.pdf
 
 ============================================================
 
