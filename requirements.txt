@@ -1,0 +1,10 @@
+pandas
+langchain
+unstructured
+unstructured[pdf]
+langchain-unstructured
+langchain-community
+langchain-core
+langchain-google-genai
+dotenv
+chromadb
